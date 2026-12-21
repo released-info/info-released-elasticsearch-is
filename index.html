@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<!--timestamp=1794628501-->
+<!--timestamp=1797871132-->
 
 <head>
   <meta charset="UTF-8">
@@ -23,14 +23,14 @@
   <meta property="og:url" content="https://is.elasticsearch.released.info" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Is Elasticsearch 9.6 Released?" />
-  <meta property="og:description" content="There is no information about Elasticsearch 9.6 release! Still waiting! #released.info" />
+  <meta property="og:description" content="Elasticsearch 9.6 has been released! #released.info" />
   <meta property="og:image" content="https://released.info/assets/img/technologies/elasticsearch/elasticsearch-logo.png" />
 
   <!-- twitter -->
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:site" content="ReleasedInfo" />
   <meta name="twitter:title" content="Is Elasticsearch 9.6 Released?" />
-  <meta name="twitter:description" content="There is no information about Elasticsearch 9.6 release! Still waiting! #released.info" />
+  <meta name="twitter:description" content="Elasticsearch 9.6 has been released! #released.info" />
   <meta name="twitter:image" content="https://released.info/assets/img/technologies/elasticsearch/elasticsearch-logo.png" />
 
   <meta name="url" content="https://is.elasticsearch.released.info" />
@@ -47,7 +47,7 @@
 
 <body>
 
-  <input id="released-days" type="hidden" value="-1" />
+  <input id="released-days" type="hidden" value="0" />
 
   <main role="main">
     <a href="https://released.info/index.html" class="go-back"><i class="bi bi-arrow-left"></i></a>
@@ -85,15 +85,15 @@
 
             <!-- CHOOSE ONE OF BELOW SECTIONS HERE -->
 
-            
+            <span>
+              <div class="white-box" id="time-out">
+                It's Out!
+              </div>
+            </span>
             
             <!-- A counter that reached zero falls back to "Not Yet" instead of an empty box until the state is updated -->
             
-            <span>
-              <div class="white-box" id="no-information">
-                No information
-              </div>
-            </span>
+            
 
             <!-- END -->
 
@@ -102,12 +102,12 @@
         <div class="row">
           <div class="col-lg-8">
             <h3 id="highlightTextDescription1">
-              There is <span class="btn-primary">no announced release date</span> for Elasticsearch 9.6
+              Elasticsearch 9.6 has been released on <span class="btn-primary">7th December 2026</span>
             </h3>
           </div>
           <div class="col-lg-8">
             <h4 id="highlightTextDescription2">
-              Elasticsearch 9.5 has been released on 4th August 2026, the latest version is 9.5.4
+              There is no information about the next release yet
             </h4>
           </div>
         </div>
@@ -120,61 +120,7 @@
       </div>
     </section>
 
-    <section class="features-section">
-      <div class="container-lg">
-        <h2>
-          Meet Elasticsearch 9.5
-        </h2>
-        <div class="row mb-5">
-          <div class="col-md-5">
-
-            <ul>
-              <li>
-                Columnar index mode
-              </li>
-            </ul>
-
-            <ul>
-              <li>
-                VectorDB index mode with auto-calibration
-              </li>
-            </ul>
-
-            <ul>
-              <li>
-                ES95 codec: ~20% smaller time series storage
-              </li>
-            </ul>
-
-          </div>
-          <div class="col-md-5">
-            <ul>
-              <li>
-                Batched multi-shard query execution
-              </li>
-            </ul>
-            <ul>
-              <li>
-                Native PromQL generally available
-              </li>
-            </ul>
-            <ul>
-              <li>
-                Agent observability (technical preview)
-              </li>
-            </ul>
-          </div>
-        </div>
-        <div class="text-center">
-          <a target="_blank" href="https://www.elastic.co/blog/whats-new-elastic-9-5-0" class="btn btn-primary btn-lg">Read more</a>
-        </div>
-      </div>
-      <div class="logo-container">
-        <span role="img" aria-label="Elasticsearch logo"
-          style="background-image: url(&#39;https://released.info/assets/img/technologies/elasticsearch/elasticsearch-logo2.png&#39;);">
-        </span>
-      </div>
-    </section>
+    
 
     <section class="posts-section">
       <div class="container-lg">
